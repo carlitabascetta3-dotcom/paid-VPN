@@ -1,0 +1,17 @@
+{
+  "name": "paid-vpn",
+  "version": "1.0.0",
+  "description": "VPN comparison and rating site for Russia",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML site - no build required'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": ["vpn", "russia", "analytics"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
